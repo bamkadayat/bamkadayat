@@ -1,14 +1,26 @@
-# Hi, I'm Bam Kadayat 
+# 👋 Hi, I'm Bam Kadayat 
 
-## FullStack developer (React, TypeScript, Node.js)
-FullStack Developer in Oslo with over six years in fintech. My master's in Universal Design means accessibility shapes every interface I build. I enjoy making products that are simple to use and built with care.
+Full-stack developer in Oslo with a frontend focus and 6+ years in fintech. I build dashboards, investor portals and AI-powered tools with React, Next.js, TypeScript and Node.js.
 
-### Education
+With a master's in Universal Design of ICT, I make accessibility part of every interface I build. I enjoy turning complex data into products that are simple to use.
 
-**MSc in Universal Design of ICT** — OsloMet, Oslo, Norway  
-*Research focus:* Web accessibility and readability for screen reader users
+### Interests
 
-**BSc in Computer Science** — Kathmandu, Nepal
+- I'm interested in frontend architecture, accessibility (WCAG), AI agents and fintech.
+- I'm currently learning cloud (Azure Fundamentals, AZ-900) and building AI agents with guardrails.
+- I'm looking to collaborate on accessible design systems, data-heavy dashboards and AI-powered web apps.
+- urrently building a full-stack delivery platform, from booking to signed delivery.
+
+### Skills
+
+- **Frontend:** React, Next.js, Vue, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, SCSS
+- **Backend:** Node.js, REST APIs, Prisma
+- **Databases:** PostgreSQL, MySQL
+- **Testing:** Vitest, React Testing Library
+- **Cloud:** Google Cloud Platform (GCP)
+- **AI:** OpenAI API, Anthropic API, AI agents, guardrails, Claude Code
+- **Accessibility:** Universal design, WCAG
+- **Tools:** Git, GitHub, Figma
 
 ---
 
