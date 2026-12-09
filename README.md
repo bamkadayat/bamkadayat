@@ -9,7 +9,7 @@ With a master's in Universal Design of ICT, I make accessibility part of every i
 - I'm interested in frontend architecture, accessibility (WCAG), AI agents and fintech.
 - I'm currently learning cloud (Azure Fundamentals, AZ-900) and building AI agents with guardrails.
 - I'm looking to collaborate on accessible design systems, data-heavy dashboards and AI-powered web apps.
-- urrently building a full-stack delivery platform, from booking to signed delivery.
+- Currently building a full-stack delivery platform, from booking to signed delivery.
 
 ### Skills
 
