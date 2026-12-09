@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Bam Kadayat 
 
-Full-stack developer in Oslo with a frontend focus and 6+ years in fintech. I build dashboards, investor portals and AI-powered tools with React, Next.js, TypeScript and Node.js.
+Frontend developer in Oslo with a Full-stack focus and 6+ years in fintech. I build dashboards, investor portals and AI-powered tools with React, Next.js, TypeScript and Node.js.
 
 With a master's in Universal Design of ICT, I make accessibility part of every interface I build. I enjoy turning complex data into products that are simple to use.
 
